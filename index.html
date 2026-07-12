@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Richaed Hong - 어플리케이션 개발자</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-white text-slate-900">
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="#home" class="flex items-center space-x-2">
+                        <div class="w-10 h-10 bg-gradient-to-br from-blue-600 to-indigo-600 rounded-full flex items-center justify-center">
+                            <span class="text-white font-bold text-sm">RH</span>
+                        </div>
+                        <span class="hidden sm:inline font-bold text-slate-900">Richaed Hong</span>
+                    </a>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="nav-link text-slate-600 hover:text-blue-600 transition">소개</a>
+                    <a href="#skills" class="nav-link text-slate-600 hover:text-blue-600 transition">기술</a>
+                    <a href="#projects" class="nav-link text-slate-600 hover:text-blue-600 transition">프로젝트</a>
+                    <a href="#contact" class="nav-link text-slate-600 hover:text-blue-600 transition">연락처</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-slate-600 hover:text-blue-600 transition">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden pb-4 border-t border-slate-200">
+                <a href="#about" class="nav-link block py-2 text-slate-600 hover:text-blue-600">소개</a>
+                <a href="#skills" class="nav-link block py-2 text-slate-600 hover:text-blue-600">기술</a>
+                <a href="#projects" class="nav-link block py-2 text-slate-600 hover:text-blue-600">프로젝트</a>
+                <a href="#contact" class="nav-link block py-2 text-slate-600 hover:text-blue-600">연락처</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center bg-gradient-to-br from-slate-50 to-slate-100 px-4 py-20">
+        <div class="text-center">
+            <!-- Avatar -->
+            <div class="mb-8 flex justify-center">
+                <div class="w-32 h-32 bg-gradient-to-br from-blue-600 to-indigo-600 rounded-full flex items-center justify-center shadow-lg hover:shadow-2xl transition transform hover:scale-105">
+                    <span class="text-5xl font-bold text-white">RH</span>
+                </div>
+            </div>
+
+            <!-- Name & Title -->
+            <h1 class="text-5xl sm:text-6xl font-bold text-slate-900 mb-4 animate-fade-in">Richaed Hong</h1>
+            <p class="text-2xl sm:text-3xl text-blue-600 font-semibold mb-6 animate-fade-in-delay">어플리케이션 개발자</p>
+            <p class="text-lg text-slate-600 mb-8 max-w-2xl mx-auto animate-fade-in-delay-2">20년 이상의 경험과 전문성으로 최고의 솔루션을 제공합니다</p>
+
+            <!-- CTA Buttons -->
+            <div class="flex flex-col sm:flex-row gap-4 justify-center mb-12 animate-fade-in-delay-3">
+                <a href="#projects" class="px-8 py-3 bg-gradient-to-r from-blue-600 to-indigo-600 text-white font-semibold rounded-lg hover:shadow-lg transition transform hover:scale-105">
+                    프로젝트 보기
+                </a>
+                <a href="#contact" class="px-8 py-3 border-2 border-blue-600 text-blue-600 font-semibold rounded-lg hover:bg-blue-50 transition">
+                    연락하기
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-4 bg-white">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold text-slate-900 mb-12 text-center section-title">소개</h2>
+            <div class="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-xl p-8 md:p-12 shadow-md">
+                <p class="text-lg text-slate-700 leading-relaxed mb-6">
+                    안녕하세요! 20여년 동안 다양한 프로그램 개발 및 프로젝트를 관리한 경험자입니다.
+                </p>
+                <p class="text-lg text-slate-700 leading-relaxed">
+                    저희 사이트를 보시면서 많은 응원 부탁드립니다.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 px-4 bg-slate-50">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold text-slate-900 mb-12 text-center section-title">기술 스택</h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+                <div class="skill-card bg-white rounded-lg p-6 shadow-md hover:shadow-lg hover:scale-105 transition transform text-center">
+                    <div class="text-4xl mb-3">🔷</div>
+                    <h3 class="font-semibold text-slate-900 mb-2">C#</h3>
+                    <p class="text-sm text-slate-600">백엔드 개발</p>
+                </div>
+                <div class="skill-card bg-white rounded-lg p-6 shadow-md hover:shadow-lg hover:scale-105 transition transform text-center">
+                    <div class="text-4xl mb-3">🪟</div>
+                    <h3 class="font-semibold text-slate-900 mb-2">WPF</h3>
+                    <p class="text-sm text-slate-600">데스크톱 앱</p>
+                </div>
+                <div class="skill-card bg-white rounded-lg p-6 shadow-md hover:shadow-lg hover:scale-105 transition transform text-center">
+                    <div class="text-4xl mb-3">📝</div>
+                    <h3 class="font-semibold text-slate-900 mb-2">HTML</h3>
+                    <p class="text-sm text-slate-600">웹 마크업</p>
+                </div>
+                <div class="skill-card bg-white rounded-lg p-6 shadow-md hover:shadow-lg hover:scale-105 transition transform text-center">
+                    <div class="text-4xl mb-3">🎨</div>
+                    <h3 class="font-semibold text-slate-900 mb-2">CSS</h3>
+                    <p class="text-sm text-slate-600">웹 스타일</p>
+                </div>
+                <div class="skill-card bg-white rounded-lg p-6 shadow-md hover:shadow-lg hover:scale-105 transition transform text-center">
+                    <div class="text-4xl mb-3">☕</div>
+                    <h3 class="font-semibold text-slate-900 mb-2">JAVA</h3>
+                    <p class="text-sm text-slate-600">엔터프라이즈</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 px-4 bg-white">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold text-slate-900 mb-12 text-center section-title">프로젝트</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="project-card bg-gradient-to-br from-blue-50 to-indigo-50 rounded-lg p-6 shadow-md hover:shadow-xl hover:scale-105 transition transform">
+                    <div class="text-3xl mb-4">💰</div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">금융 시스템 개발 구축</h3>
+                    <p class="text-slate-600 text-sm">
+                        안전하고 신뢰성 있는 금융 거래 시스템 구축으로 기업의 재무 운영을 효율화했습니다.
+                    </p>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card bg-gradient-to-br from-green-50 to-emerald-50 rounded-lg p-6 shadow-md hover:shadow-xl hover:scale-105 transition transform">
+                    <div class="text-3xl mb-4">🛒</div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">쇼핑몰 사이트 구축</h3>
+                    <p class="text-slate-600 text-sm">
+                        사용자 친화적인 인터페이스와 강력한 백엔드로 안정적인 전자상거래 플랫폼을 제공했습니다.
+                    </p>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card bg-gradient-to-br from-purple-50 to-pink-50 rounded-lg p-6 shadow-md hover:shadow-xl hover:scale-105 transition transform">
+                    <div class="text-3xl mb-4">💳</div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">전자결제 프로그램 구축</h3>
+                    <p class="text-slate-600 text-sm">
+                        안전한 결제 게이트웨이 구현으로 고객의 신뢰와 거래의 안정성을 확보했습니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-4 bg-slate-50">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl font-bold text-slate-900 mb-12 section-title">연락처</h2>
+            <p class="text-lg text-slate-600 mb-8">
+                질문이나 제안사항이 있으신가요? 언제든지 연락해주세요.
+            </p>
+
+            <div class="bg-white rounded-lg p-8 shadow-md inline-block">
+                <div class="flex items-center justify-center space-x-3 mb-6">
+                    <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                    </svg>
+                    <a href="mailto:Kkbhong02@gmail.com" class="text-blue-600 hover:text-indigo-600 font-semibold text-lg transition">
+                        Kkbhong02@gmail.com
+                    </a>
+                </div>
+                <button id="copy-email-btn" class="px-6 py-2 bg-gradient-to-r from-blue-600 to-indigo-600 text-white font-semibold rounded-lg hover:shadow-lg transition">
+                    이메일 복사
+                </button>
+                <div id="toast" class="hidden fixed top-4 right-4 bg-green-500 text-white px-6 py-3 rounded-lg shadow-lg"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white py-8 px-4">
+        <div class="max-w-6xl mx-auto text-center">
+            <p class="text-slate-400">
+                © 2026 Richaed Hong. All rights reserved.
+            </p>
+            <p class="text-slate-500 text-sm mt-2">
+                Built with HTML, CSS, JavaScript & Tailwind CSS
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
